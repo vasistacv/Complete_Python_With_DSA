@@ -1,0 +1,1 @@
+print("My name is vashista and im going a take a job in the next 2 konths with a good package")
